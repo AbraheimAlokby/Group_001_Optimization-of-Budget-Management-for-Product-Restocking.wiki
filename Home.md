@@ -53,9 +53,9 @@ Finally, the program will run the _optimizationAlgorithm_ function to optimize t
 
 ## Documentation
 
-* [Developer Documentation]
+* [Developer Documentation](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/4.-Developer-Documentation)
 
-* [User Documentation]
+* [User Documentation](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/4.-Developer-Documentation)
 
 
 
