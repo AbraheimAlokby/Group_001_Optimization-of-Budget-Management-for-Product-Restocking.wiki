@@ -4,10 +4,10 @@ This wiki is the main source of documentation for the users and developers of th
 
 ## Table of Contents
 
-* Project Description
-* Software Requirements
-* Software Design
-* Documentation
+* [Project Description](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/Home/_edit#project-description)
+* [Software Requirements](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/Home/_edit#software-requirements)
+* [Software Design](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/Home/_edit#software-design)
+* [Documentation]()
 
 ## Project Description
 
