@@ -7,7 +7,7 @@ This wiki is the main source of documentation for the users and developers of th
 * [Project Description](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/Home/_edit#project-description)
 * [Software Requirements](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/Home/_edit#software-requirements)
 * [Software Design](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/Home/_edit#software-design)
-* [Documentation]()
+* [Documentation](https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/wiki/Home/_edit#documentation)
 
 ## Project Description
 
@@ -50,6 +50,12 @@ Once the data is secured, the program will run the function _askForCases_. This 
 Once the user has confirmed that all requested cases are completed within the terminal, the program will calculate the product demand and profit with the _calculateDemand_ and _calculateProfit_ functions respectively. 
 
 Finally, the program will run the _optimizationAlgorithm_ function to optimize the results and determine the optimal selection of products to restock based on the profits, demand rank, and allocated budget for each item. This function finally displays selection amounts for the products. The flow chart representing the software functions and how they are connected with one another. 
+
+## Documentation
+
+* [Developer Documentation]
+
+* [User Documentation]
 
 
 
