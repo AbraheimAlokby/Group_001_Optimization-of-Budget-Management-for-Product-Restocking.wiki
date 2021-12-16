@@ -17,6 +17,10 @@ To apply a mathematical optimization model for real-world applications is a comp
 
 In continuation, this issue for budget management may also apply to many small businesses with a limited budget looking to expand with whatever capital they have. With a limited capacity and workforce, every minute they spend working is very essential. Therefore, instead of figuring out the budget and product purchasing manually, it would be more efficient for them if they have access to software that conducts these computations automatically. Thus, allowing for that time to be re-allocated for other major tasks within the organization. Therefore, we see that budget management software is necessary for this sector. 
 
+### References
+
+1. Reference
+
 ## Software Requirements
 
 The requirements for the optimization problem that this software will be tasked with completing must be clearly set, to ensure that the client’s expectations are met. Listed below are the software requirements: 
