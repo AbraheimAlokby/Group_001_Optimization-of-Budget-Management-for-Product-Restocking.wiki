@@ -51,7 +51,7 @@ Once the user has confirmed that all requested cases are completed within the te
 
 Finally, the program will run the _optimizationAlgorithm_ function to optimize the results and determine the optimal selection of products to restock based on the profits, demand rank, and allocated budget for each item. This function finally displays selection amounts for the products. The flow chart representing the software functions and how they are connected with one another. 
 
-![Block Diagram of Basic Functionalities of The Program](
+<img src="https://github.com/AbraheimAlokby/Group_001_Optimization-of-Budget-Management-for-Product-Restocking/blob/Project_Version_1/Images/4006.jpg" width = "750" align = "centre">
 
 ## Documentation
 
